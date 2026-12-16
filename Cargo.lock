@@ -424,7 +424,7 @@ checksum = "d5848f5a9e8117cf94f2f90faac24a87ff81600ff8628c1e3deaab572e76bfa1"
 
 [[package]]
 name = "nestrs-class-validator"
-version = "0.1.3"
+version = "0.1.4"
 dependencies = [
  "axum",
  "chrono",
@@ -440,9 +440,9 @@ dependencies = [
 
 [[package]]
 name = "nestrs-class-validator-macros"
-version = "0.1.2"
+version = "0.1.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "545b95ef66d231324f2360a8012dc364ca9ef6a36f2fe2cfccad47b82352defd"
+checksum = "95ab4f231ef9730b809c56ed3e2265f7b9c6d637aca32f8c9096cecac28e6706"
 dependencies = [
  "proc-macro2",
  "quote",
