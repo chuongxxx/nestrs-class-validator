@@ -441,6 +441,8 @@ dependencies = [
 [[package]]
 name = "nestrs-class-validator-macros"
 version = "0.1.2"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "545b95ef66d231324f2360a8012dc364ca9ef6a36f2fe2cfccad47b82352defd"
 dependencies = [
  "proc-macro2",
  "quote",
