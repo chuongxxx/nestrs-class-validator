@@ -1,6 +1,6 @@
 [package]
 name = "nestrs-class-validator"
-version = "0.1.3"
+version = "0.1.4"
 edition = "2024"
 rust-version = "1.90"
 description = "Rust port of @nestjs/class-validator metadata and validation helpers."
