@@ -1,5 +1,6 @@
 use regex::Regex;
 use serde_json::Value;
+use std::collections::HashSet;
 
 pub use serde::{Deserialize, Serialize};
 pub use serde_json::Value as JsonValue;
@@ -25,6 +26,20 @@ pub struct ValidationDecorator {
 }
 
 impl ValidationDecorator {
+    pub fn with_constraints(
+        name: impl Into<String>,
+        constraints: impl Into<Vec<JsonValue>>,
+    ) -> Self {
+        Self {
+            name: name.into(),
+            constraints: constraints.into(),
+        }
+    }
+
+    pub fn validates(&self, value: &ValidationValue) -> bool {
+        validate_rule(&self.name, value, &self.constraints)
+    }
+
     pub fn named(name: impl Into<String>) -> Self {
         Self {
             name: name.into(),
@@ -48,15 +63,71 @@ pub fn validate_rule(name: &str, value: &ValidationValue, constraints: &[Validat
         "isBoolean" => value.is_boolean(),
         "isArray" => value.is_array(),
         "isObject" => value.as_object().is_some(),
-        "isInt" => value.as_i64().is_some() || value.as_u64().is_some(),
+        "isInt" => value
+            .as_f64()
+            .is_some_and(|n| n.is_finite() && n.fract() == 0.0),
         "isNumber" => value.as_f64().is_some(),
         "isPositive" => value.as_f64().is_some_and(|v| v > 0.0),
         "isNegative" => value.as_f64().is_some_and(|v| v < 0.0),
         "isEmail" => regex_match(value, r"(?i)^[^@\s]+@[^@\s]+\.[^@\s]+$"),
         "isUrl" | "isURL" => value.as_str().is_some_and(|s| url::Url::parse(s).is_ok()),
-        "isUUID" => value
-            .as_str()
-            .is_some_and(|s| uuid::Uuid::parse_str(s).is_ok()),
+        "isUUID" | "isUuid" => uuid_rule(value, constraints.first()),
+        "min" | "max" => value
+            .as_f64()
+            .zip(constraints.first().and_then(Value::as_f64))
+            .is_some_and(|(value, bound)| {
+                if rule == "min" {
+                    value >= bound
+                } else {
+                    value <= bound
+                }
+            }),
+        "isIn" | "isNotIn" => {
+            let found = constraints
+                .first()
+                .and_then(Value::as_array)
+                .is_some_and(|values| values.iter().any(|item| js_strict_equal(value, item)));
+            if rule == "isIn" { found } else { !found }
+        }
+        "isEnum" => match constraints.first() {
+            Some(Value::Array(values)) => values.iter().any(|item| js_strict_equal(value, item)),
+            Some(Value::Object(values)) => values.values().any(|item| js_strict_equal(value, item)),
+            _ => false,
+        },
+        "arrayNotEmpty" => value.as_array().is_some_and(|items| !items.is_empty()),
+        "arrayMinSize" | "arrayMaxSize" => value
+            .as_array()
+            .zip(constraints.first().and_then(Value::as_u64))
+            .is_some_and(|(items, bound)| {
+                if rule == "arrayMinSize" {
+                    items.len() as u64 >= bound
+                } else {
+                    items.len() as u64 <= bound
+                }
+            }),
+        "arrayUnique" => value.as_array().is_some_and(|items| {
+            let mut seen = HashSet::with_capacity(items.len());
+            items
+                .iter()
+                .filter_map(js_scalar)
+                .all(|item| seen.insert(item))
+        }),
+        "matches" => matches_rule(value, constraints),
+        "each" => {
+            let Some((name, args)) = constraints.split_first() else {
+                return false;
+            };
+            let Some(name) = name.as_str() else {
+                return false;
+            };
+            if canonical_rule_name(name) == "each" {
+                return false;
+            }
+            match value {
+                Value::Array(items) => items.iter().all(|item| validate_rule(name, item, args)),
+                item => validate_rule(name, item, args),
+            }
+        }
         "isJSON" => value
             .as_str()
             .is_some_and(|s| serde_json::from_str::<Value>(s).is_ok()),
@@ -158,7 +229,20 @@ fn canonical_rule_name(name: &str) -> String {
         }
         return format!("is{rest}");
     }
-    if matches!(name, "MinLength" | "MaxLength" | "Length") {
+    if matches!(
+        name,
+        "MinLength"
+            | "MaxLength"
+            | "Length"
+            | "Min"
+            | "Max"
+            | "ArrayUnique"
+            | "ArrayNotEmpty"
+            | "ArrayMinSize"
+            | "ArrayMaxSize"
+            | "Matches"
+            | "Each"
+    ) {
         let mut chars = name.chars();
         if let Some(first) = chars.next() {
             return first.to_lowercase().chain(chars).collect();
@@ -171,8 +255,6 @@ fn is_empty(value: &ValidationValue) -> bool {
     match value {
         Value::Null => true,
         Value::String(s) => s.is_empty(),
-        Value::Array(a) => a.is_empty(),
-        Value::Object(o) => o.is_empty(),
         _ => false,
     }
 }
@@ -216,4 +298,128 @@ fn default_validate(value: &ValidationValue) -> bool {
         Value::Null => false,
         _ => true,
     }
+}
+
+// JSON scalars can be compared with JavaScript's strict equality. JSON objects
+// always deserialize as separate references, which are not strictly equal.
+#[derive(PartialEq, Eq, Hash)]
+enum JsScalar<'a> {
+    Null,
+    Bool(bool),
+    Str(&'a str),
+    Number(u64),
+}
+
+fn js_scalar(value: &Value) -> Option<JsScalar<'_>> {
+    match value {
+        Value::Null => Some(JsScalar::Null),
+        Value::Bool(value) => Some(JsScalar::Bool(*value)),
+        Value::String(value) => Some(JsScalar::Str(value)),
+        Value::Number(value) => value
+            .as_f64()
+            .map(|n| JsScalar::Number(if n == 0.0 { 0 } else { n.to_bits() })),
+        _ => None,
+    }
+}
+
+fn js_strict_equal(left: &Value, right: &Value) -> bool {
+    js_scalar(left)
+        .zip(js_scalar(right))
+        .is_some_and(|(left, right)| left == right)
+}
+
+fn uuid_rule(value: &Value, version: Option<&Value>) -> bool {
+    let Some(value) = value.as_str() else {
+        return false;
+    };
+    let Ok(id) = uuid::Uuid::parse_str(value) else {
+        return false;
+    };
+    if !id.hyphenated().to_string().eq_ignore_ascii_case(value) {
+        return false;
+    }
+    let version_owned;
+    let version = match version {
+        None | Some(Value::Null) => "all",
+        Some(Value::String(value)) => value.as_str(),
+        Some(Value::Number(value)) if value.as_u64().is_some() => {
+            version_owned = value.to_string();
+            version_owned.as_str()
+        }
+        _ => return false,
+    };
+    let variant = id.get_variant();
+    let v = id.get_version_num();
+    let rfc = variant == uuid::Variant::RFC4122 && (1..=8).contains(&v);
+    match version {
+        "all" => rfc || id.is_nil() || id.as_u128() == u128::MAX,
+        "loose" => true,
+        "nil" => id.is_nil(),
+        "max" => id.as_u128() == u128::MAX,
+        "1" | "2" | "3" | "4" | "5" | "6" | "7" | "8" => rfc && version.parse::<usize>() == Ok(v),
+        _ => false,
+    }
+}
+
+fn matches_rule(value: &Value, constraints: &[Value]) -> bool {
+    let Some((value, pattern)) = value
+        .as_str()
+        .zip(constraints.first().and_then(Value::as_str))
+    else {
+        return false;
+    };
+    let flags = match constraints.get(1) {
+        None => "",
+        Some(Value::String(flags))
+            if flags.chars().all(|c| "imsu".contains(c))
+                && flags.chars().collect::<HashSet<_>>().len() == flags.len() =>
+        {
+            flags
+        }
+        _ => return false,
+    };
+    regex::RegexBuilder::new(&js_ascii_classes(pattern))
+        .case_insensitive(flags.contains('i'))
+        .multi_line(flags.contains('m'))
+        .dot_matches_new_line(flags.contains('s'))
+        .build()
+        .is_ok_and(|regex| regex.is_match(value))
+}
+
+// ECMAScript digits and word characters are ASCII, even with its Unicode flag.
+// Preserve literals and escaped brackets while converting positive short classes.
+fn js_ascii_classes(pattern: &str) -> String {
+    let mut output = String::with_capacity(pattern.len());
+    let mut chars = pattern.chars();
+    let mut in_class = false;
+    while let Some(ch) = chars.next() {
+        match ch {
+            '\\' => match chars.next() {
+                Some('d') => output.push_str(if in_class { "0-9" } else { "[0-9]" }),
+                Some('w') => output.push_str(if in_class {
+                    "a-zA-Z0-9_"
+                } else {
+                    "[a-zA-Z0-9_]"
+                }),
+                Some('D') if !in_class => output.push_str("[^0-9]"),
+                Some('W') if !in_class => output.push_str("[^a-zA-Z0-9_]"),
+                escaped => {
+                    output.push(ch);
+                    if let Some(escaped) = escaped {
+                        output.push(escaped);
+                    }
+                }
+            },
+            '[' => {
+                in_class = true;
+                output.push(ch);
+            }
+            ']' => {
+                in_class = false;
+                output.push(ch);
+            }
+            _ => output.push(ch),
+        }
+    }
+    output
 }

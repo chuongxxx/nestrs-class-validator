@@ -1,0 +1,1838 @@
+[
+  {
+    "rule": "min",
+    "value": null,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "min",
+    "value": "5",
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "min",
+    "value": -1,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "min",
+    "value": 0,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "min",
+    "value": 1,
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "min",
+    "value": 1.5,
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "min",
+    "value": 2,
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "min",
+    "value": true,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "min",
+    "value": null,
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "min",
+    "value": "5",
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "min",
+    "value": -1,
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "min",
+    "value": 0,
+    "constraints": [
+      0
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "min",
+    "value": 1,
+    "constraints": [
+      0
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "min",
+    "value": 1.5,
+    "constraints": [
+      0
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "min",
+    "value": 2,
+    "constraints": [
+      0
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "min",
+    "value": true,
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": null,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": "5",
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": -1,
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "max",
+    "value": 0,
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "max",
+    "value": 1,
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "max",
+    "value": 1.5,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": 2,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": true,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": null,
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": "5",
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": -1,
+    "constraints": [
+      0
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "max",
+    "value": 0,
+    "constraints": [
+      0
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "max",
+    "value": 1,
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": 1.5,
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": 2,
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "max",
+    "value": true,
+    "constraints": [
+      0
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": null,
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": false,
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 0,
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "0",
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "vi",
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isIn",
+    "value": "en",
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isIn",
+    "value": "fr",
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 301,
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "302",
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 308,
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 309,
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": null,
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": false,
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 0,
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "0",
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "vi",
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "en",
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "fr",
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 301,
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isIn",
+    "value": "302",
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 308,
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isIn",
+    "value": 309,
+    "constraints": [
+      [
+        301,
+        302,
+        307,
+        308
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": null,
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isIn",
+    "value": false,
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isIn",
+    "value": 0,
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isIn",
+    "value": "0",
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "vi",
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "en",
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "fr",
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 301,
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": "302",
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 308,
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isIn",
+    "value": 309,
+    "constraints": [
+      [
+        null,
+        false,
+        0
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isNotIn",
+    "value": "vi",
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isNotIn",
+    "value": "fr",
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isNotIn",
+    "value": null,
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isNotIn",
+    "value": {},
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isNotIn",
+    "value": [],
+    "constraints": [
+      [
+        "vi",
+        "en"
+      ]
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isEnum",
+    "value": "red",
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isEnum",
+    "value": "blue",
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isEnum",
+    "value": "green",
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": "Open",
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": 0,
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": 1,
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": "0",
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": null,
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": {},
+    "constraints": [
+      {
+        "red": "red",
+        "blue": "blue"
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": "red",
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": "blue",
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": "green",
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": "Open",
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isEnum",
+    "value": 0,
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isEnum",
+    "value": 1,
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isEnum",
+    "value": "0",
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": null,
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEnum",
+    "value": {},
+    "constraints": [
+      {
+        "0": "Open",
+        "Open": 0,
+        "Closed": 1
+      }
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "arrayUnique",
+    "value": [],
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "arrayUnique",
+    "value": [
+      1,
+      2
+    ],
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "arrayUnique",
+    "value": [
+      1,
+      1
+    ],
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayUnique",
+    "value": [
+      1,
+      "1"
+    ],
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "arrayUnique",
+    "value": [
+      0,
+      0
+    ],
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayUnique",
+    "value": [
+      null,
+      null
+    ],
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayUnique",
+    "value": [
+      {
+        "x": 1
+      },
+      {
+        "x": 1
+      }
+    ],
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "arrayUnique",
+    "value": [
+      [
+        1
+      ],
+      [
+        1
+      ]
+    ],
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "arrayUnique",
+    "value": "abc",
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayUnique",
+    "value": {},
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayNotEmpty",
+    "value": null,
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayNotEmpty",
+    "value": "abc",
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayNotEmpty",
+    "value": {},
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayNotEmpty",
+    "value": [],
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "arrayNotEmpty",
+    "value": [
+      false
+    ],
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "arrayMinSize",
+    "value": null,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "arrayMinSize",
+    "value": "abc",
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "arrayMinSize",
+    "value": [],
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "arrayMinSize",
+    "value": [
+      false
+    ],
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "arrayMaxSize",
+    "value": null,
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "arrayMaxSize",
+    "value": "abc",
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "arrayMaxSize",
+    "value": [],
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "arrayMaxSize",
+    "value": [
+      false
+    ],
+    "constraints": [
+      1
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "arrayMaxSize",
+    "value": [
+      1,
+      2
+    ],
+    "constraints": [
+      1
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "123",
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "١٢٣",
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "abc",
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "AbC",
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "a\nb",
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "\n",
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "",
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": null,
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": 123,
+    "constraints": [
+      "^\\d+$"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "123",
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "١٢٣",
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "abc",
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "AbC",
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "a\nb",
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "\n",
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "",
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": null,
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": 123,
+    "constraints": [
+      "^[A-Z]+$",
+      "i"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": "123",
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "١٢٣",
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "abc",
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "AbC",
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "a\nb",
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "\n",
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "matches",
+    "value": "",
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": null,
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "matches",
+    "value": 123,
+    "constraints": [
+      "^.+$",
+      "s"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-a716-446655440000",
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-11d4-a716-446655440000",
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400e29b41d4a716446655440000",
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-1716-446655440000",
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "00000000-0000-0000-0000-000000000000",
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": null,
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "bad",
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-a716-446655440000",
+    "constraints": [
+      "4"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-11d4-a716-446655440000",
+    "constraints": [
+      "4"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400e29b41d4a716446655440000",
+    "constraints": [
+      "4"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-1716-446655440000",
+    "constraints": [
+      "4"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "00000000-0000-0000-0000-000000000000",
+    "constraints": [
+      "4"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+    "constraints": [
+      "4"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": null,
+    "constraints": [
+      "4"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "bad",
+    "constraints": [
+      "4"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-a716-446655440000",
+    "constraints": [
+      4
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-11d4-a716-446655440000",
+    "constraints": [
+      4
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400e29b41d4a716446655440000",
+    "constraints": [
+      4
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-1716-446655440000",
+    "constraints": [
+      4
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "00000000-0000-0000-0000-000000000000",
+    "constraints": [
+      4
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+    "constraints": [
+      4
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": null,
+    "constraints": [
+      4
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "bad",
+    "constraints": [
+      4
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-a716-446655440000",
+    "constraints": [
+      "loose"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-11d4-a716-446655440000",
+    "constraints": [
+      "loose"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400e29b41d4a716446655440000",
+    "constraints": [
+      "loose"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-1716-446655440000",
+    "constraints": [
+      "loose"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "00000000-0000-0000-0000-000000000000",
+    "constraints": [
+      "loose"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+    "constraints": [
+      "loose"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": null,
+    "constraints": [
+      "loose"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "bad",
+    "constraints": [
+      "loose"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-a716-446655440000",
+    "constraints": [
+      "nil"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-11d4-a716-446655440000",
+    "constraints": [
+      "nil"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400e29b41d4a716446655440000",
+    "constraints": [
+      "nil"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-1716-446655440000",
+    "constraints": [
+      "nil"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "00000000-0000-0000-0000-000000000000",
+    "constraints": [
+      "nil"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+    "constraints": [
+      "nil"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": null,
+    "constraints": [
+      "nil"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "bad",
+    "constraints": [
+      "nil"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-a716-446655440000",
+    "constraints": [
+      "max"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-11d4-a716-446655440000",
+    "constraints": [
+      "max"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400e29b41d4a716446655440000",
+    "constraints": [
+      "max"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "550e8400-e29b-41d4-1716-446655440000",
+    "constraints": [
+      "max"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "00000000-0000-0000-0000-000000000000",
+    "constraints": [
+      "max"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "ffffffff-ffff-ffff-ffff-ffffffffffff",
+    "constraints": [
+      "max"
+    ],
+    "accepted": true
+  },
+  {
+    "rule": "isUUID",
+    "value": null,
+    "constraints": [
+      "max"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isUUID",
+    "value": "bad",
+    "constraints": [
+      "max"
+    ],
+    "accepted": false
+  },
+  {
+    "rule": "isEmpty",
+    "value": null,
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isEmpty",
+    "value": "",
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isEmpty",
+    "value": [],
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isEmpty",
+    "value": {},
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isEmpty",
+    "value": false,
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isEmpty",
+    "value": 0,
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isEmpty",
+    "value": " ",
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isNotEmpty",
+    "value": null,
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isNotEmpty",
+    "value": "",
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isNotEmpty",
+    "value": [],
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isNotEmpty",
+    "value": {},
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isNotEmpty",
+    "value": false,
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isNotEmpty",
+    "value": 0,
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isNotEmpty",
+    "value": " ",
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isInt",
+    "value": null,
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isInt",
+    "value": 0,
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isInt",
+    "value": 1,
+    "constraints": [],
+    "accepted": true
+  },
+  {
+    "rule": "isInt",
+    "value": 1.25,
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isInt",
+    "value": "1",
+    "constraints": [],
+    "accepted": false
+  },
+  {
+    "rule": "isInt",
+    "value": true,
+    "constraints": [],
+    "accepted": false
+  }
+]
